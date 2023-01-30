@@ -33,7 +33,7 @@ node tests/tools/update-fixtures.js
 node tests/tools/update-readme.js
 ```
 
-### Get report identifying devices based on the google devices list
+### Get list diff of devices based on the google devices
 ```
 node tests/tools/report-google-device.js
 ```
